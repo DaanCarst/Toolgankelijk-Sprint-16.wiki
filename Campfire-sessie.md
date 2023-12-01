@@ -15,3 +15,5 @@ Wij zijn de analyse fase begonnen door de eerste 5 componenten te verdelen onder
 ## Wat heb je gedaan toen een taak klaar was?
 
 Wij waren bezig met het maken van een NPM library wat ervoor zorgde dat alles op het einde wat langer duurde. Dit veroorzaakte dus dat sommige wat langer bezig waren dan de andere omdat die nog wat moeite hadden met het gebruiken van de NPM library. De gene die dan eerder klaar waren met de taken die wij hadden verdeeld op het begin hebben de andere geholpen door te vertellen hoe de NPM library werkt en hoe je deze bijvoorbeeld zou kunnen updaten met een nieuw component. Hierdoor zijn we 1 dag langer gebleven om iedereen te kunnen helpen tot alles af is.
+
+![](https://cdn.discordapp.com/attachments/624189050516930581/1180078818279567381/Kampvuur_sessie.jpg?ex=657c1d0b&is=6569a80b&hm=d24da651523d989783dd4f481fd0b098406db854fbda5e6a87a5b9560927268f&)
