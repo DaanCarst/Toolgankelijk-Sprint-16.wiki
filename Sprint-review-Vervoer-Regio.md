@@ -3,3 +3,6 @@ Op 30 november Hebben wij als groep onze website en nieuwe bevindingen gepresent
 
 ## Link toevoegen pagina
 Zelf heb ik ook gewerkt aan een nieuwe pagina waar je een link kunt toevoegen. Deze pagina heb ik aan de opdrachtgever laten zien en uitgelegd hoe deze zal werken en waar die zou komen. Zelf heb ik hem nog niet op de huidige website kunnen plaatsen omdat wij wat problemen hadden met onze component library. Ik heb ook verteld wat de bepaalde velden betekenen en waarom deze hier staan. Bijvoorbeeld heb ik dan uitgelegd waarom er nu een optie bij is gekomen om een naam te geven aan een link die je toevoegd (dit was omdat hiervoor wat verwarring ontstond omdat je niet duidelijk kon zien met welke pagina je bezig was).
+
+### Bewerken van pagina
+Uit het laten zien van de pagina voor het toevoegen van een link is de klant gekomen met dat hun het erg handig lijkt dat er een optie zou zijn om een partner of URL te kunnen bewerken als er iets anders moet of kunnen verwijderen als deze niet meer nodig is.
